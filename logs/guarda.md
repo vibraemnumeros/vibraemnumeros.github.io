@@ -1,5 +1,5 @@
 # Guarda contra perda de dados — última execução
 
-Executado em 2026-11-28 07:50 UTC
+Executado em 2026-11-30 11:34 UTC
 
 Nenhum dado perdido: todas as atualizações só acrescentaram ou corrigiram valores.

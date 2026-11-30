@@ -1,7 +1,18 @@
 {
 "fonte": "B3 — Plantão de Notícias (documentos entregues pela Vibra à CVM, com o link no sistema da CVM)",
-"atualizado_em": "2026-11-28T07:47:06Z",
+"atualizado_em": "2026-11-30T11:33:33Z",
 "noticias": [
+{
+"id": 3570574,
+"data_hora": "2026-11-30 08:32:35",
+"titulo": "VIBRA (VBBR-NM) - Outros Comunicados ao Mercado - 30/11/26",
+"doc": "IPE",
+"categoria": "Comunicado ao Mercado",
+"tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+"data_ref": "2026-11-30",
+"assunto": "Outros Comunicados ao Mercado",
+"protocolo": "1594668"
+},
 {
 "id": 3549815,
 "data_hora": "2026-11-10 18:32:46",
