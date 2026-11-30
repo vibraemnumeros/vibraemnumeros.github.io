@@ -1,6 +1,6 @@
 # B3 — última execução
 
-Executado em 2026-11-30 11:33 UTC
+Executado em 2026-11-30 23:26 UTC
 
 - anos reaproveitados do arquivo anterior: 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025
 - 2026: arquivo anual não baixado nesta execução (rápida); 226 pregões já gravados + arquivos diários

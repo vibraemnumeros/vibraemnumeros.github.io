@@ -1,6 +1,6 @@
 # Documentos — última execução
 
-Executado em 2026-11-30 11:34 UTC
+Executado em 2026-11-30 23:27 UTC
 
 - vibra_df: PDF do pacote do RAD (antes da base IPE semanal): ITR 3T26
 - vibra_df: 32 no índice, 0 novos, 0 falhas
