@@ -1,10 +1,9 @@
 {
- "verificado_em": "2026-11-23T23:03:19Z",
- "total": 1364,
- "ok": 1364,
+ "verificado_em": "2026-12-01T00:29:43Z",
+ "total": 1365,
+ "ok": 1365,
  "por_tipo": {
-  "documento": 1360,
-  "documento após nova tentativa": 2,
+  "documento": 1363,
   "página da CVM sem o arquivo (persistente)": 2
  },
  "paginas": [

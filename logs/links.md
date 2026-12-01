@@ -1,4 +1,4 @@
-# Verificação de links — 2026-11-23T23:03:19Z
+# Verificação de links — 2026-12-01T00:29:43Z
 
-1364 links verificados; 1364 ok (1360 documento, 2 documento após nova tentativa, 2 página da CVM sem o arquivo (persistente)); 0 quebrados.
+1365 links verificados; 1365 ok (1363 documento, 2 página da CVM sem o arquivo (persistente)); 0 quebrados.
 
