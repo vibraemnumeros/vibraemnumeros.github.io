@@ -1,7 +1,18 @@
 {
 "fonte": "B3 — Plantão de Notícias (documentos entregues pela Vibra à CVM, com o link no sistema da CVM)",
-"atualizado_em": "2026-12-02T13:10:49Z",
+"atualizado_em": "2026-12-02T17:05:48Z",
 "noticias": [
+{
+"id": 3574976,
+"data_hora": "2026-12-02 14:05:02",
+"titulo": "VIBRA (VBBR-NM) - Calendario de Eventos Corporativos - ate 31/12/27",
+"doc": "IPE",
+"categoria": "Calendário de Eventos Corporativos",
+"tipo": "",
+"data_ref": "2027-12-31",
+"assunto": "Calendario de Eventos Corporativos - ate 31/12/27",
+"protocolo": "1595899"
+},
 {
 "id": 3574656,
 "data_hora": "2026-12-02 10:09:31",
