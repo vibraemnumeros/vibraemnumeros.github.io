@@ -1,5 +1,5 @@
 # RAD (ITR/DFP direto da CVM) — última execução
 
-Executado em 2026-12-03 23:30 UTC
+Executado em 2026-12-04 01:04 UTC
 
 Nenhum ITR/DFP novo.
