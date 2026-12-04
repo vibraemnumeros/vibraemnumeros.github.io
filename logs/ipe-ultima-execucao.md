@@ -1,6 +1,6 @@
 # IPE (comunicados e fatos relevantes) — última execução
 
-Executado em 2026-12-04 09:11 UTC
+Executado em 2026-12-04 19:10 UTC
 
 - 2017: 26 documentos da Vibra
 - 2018: 153 documentos da Vibra
