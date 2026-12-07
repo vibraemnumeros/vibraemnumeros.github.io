@@ -1,7 +1,17 @@
 {
  "grupo": "vibra_proventos",
- "atualizado_em": "2026-12-05T07:47:06Z",
+ "atualizado_em": "2026-12-07T22:52:29Z",
  "documentos": [
+  {
+   "protocolo": "024295IPE021220260188998591-54",
+   "data_entrega": "2026-12-02",
+   "data_referencia": "2026-12-02",
+   "categoria": "Comunicado ao Mercado",
+   "tipo": "Outros Comunicados Não Considerados Fatos Relevantes",
+   "assunto": "Remuneração aos Acionistas",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1596059&numSequencia=1120765&numVersao=1",
+   "arquivo": "2026-12-02_1596059.txt"
+  },
   {
    "protocolo": "024295IPE140820260130936892-28",
    "data_entrega": "2026-08-19",
