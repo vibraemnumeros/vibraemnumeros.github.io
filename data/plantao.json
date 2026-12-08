@@ -1,7 +1,18 @@
 {
 "fonte": "B3 — Plantão de Notícias (documentos entregues pela Vibra à CVM, com o link no sistema da CVM)",
-"atualizado_em": "2026-12-08T10:54:57Z",
+"atualizado_em": "2026-12-08T11:24:31Z",
 "noticias": [
+{
+"id": 3580079,
+"data_hora": "2026-12-08 08:24:16",
+"titulo": "VIBRA (VBBR-NM) - Apresentacao a analistas/agentes mercado - 08/12/26",
+"doc": "IPE",
+"categoria": "Comunicado ao Mercado",
+"tipo": "Apresentações a analistas/agentes do mercado",
+"data_ref": "2026-12-08",
+"assunto": "Apresentacao a analistas/agentes mercado",
+"protocolo": "1597902"
+},
 {
 "id": 3580024,
 "data_hora": "2026-12-07 19:51:09",
