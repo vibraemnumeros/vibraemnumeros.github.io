@@ -1,6 +1,6 @@
 # Dívida — última execução
 
-Executado em 2026-12-08 23:31 UTC
+Executado em 2026-12-09 11:20 UTC
 
 - 2018-03-16 : tabela de vencimentos não encontrada
 - 2019-02-26 : tabela de vencimentos não encontrada
