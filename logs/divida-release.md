@@ -1,6 +1,6 @@
 # Dívida líquida divulgada nos releases
 
-Executado em 2026-12-11 15:05 UTC
+Executado em 2026-12-12 00:28 UTC
 
 - 4T17 (2018-03-13): linha de dívida líquida não lida
 - 3T18 (2018-11-05): linha de dívida líquida não lida
