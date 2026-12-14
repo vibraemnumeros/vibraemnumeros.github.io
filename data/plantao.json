@@ -1,7 +1,18 @@
 {
 "fonte": "B3 — Plantão de Notícias (documentos entregues pela Vibra à CVM, com o link no sistema da CVM)",
-"atualizado_em": "2026-12-14T12:38:38Z",
+"atualizado_em": "2026-12-14T14:53:38Z",
 "noticias": [
+{
+"id": 3586391,
+"data_hora": "2026-12-14 11:53:19",
+"titulo": "VIBRA (VBBR-NM) - Sumario Reuniao Conselho Administracao - 01/12/26",
+"doc": "IPE",
+"categoria": "Reunião da Administração",
+"tipo": "Conselho de Administração",
+"data_ref": "2026-12-01",
+"assunto": "Sumario Reuniao Conselho Administracao",
+"protocolo": "1600381"
+},
 {
 "id": 3586019,
 "data_hora": "2026-12-14 09:37:18",
