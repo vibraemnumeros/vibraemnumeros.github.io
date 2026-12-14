@@ -1,4 +1,4 @@
-# MD&A redigido — 2026-12-12T14:52:12Z
+# MD&A redigido — 2026-12-14T12:39:46Z
 
 Modelo: claude-sonnet-5-5
 
