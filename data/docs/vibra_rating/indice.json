@@ -1,7 +1,18 @@
 {
  "grupo": "vibra_rating",
- "atualizado_em": "2026-12-15T07:43:53Z",
+ "atualizado_em": "2026-12-15T14:15:01Z",
  "documentos": [
+  {
+   "protocolo": "RAD-1600861",
+   "data_entrega": "2026-12-15",
+   "data_referencia": "2026-12-11",
+   "categoria": "Dados Econômico-Financeiros",
+   "tipo": "Relatório de Agência de Rating",
+   "assunto": "Relatorio de Agencia de Rating",
+   "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1600861",
+   "arquivo": "2026-12-15_1600861.txt",
+   "provisorio": true
+  },
   {
    "protocolo": "024295IPE080920260122033692-14",
    "data_entrega": "2026-09-08",
