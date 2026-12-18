@@ -1,11 +1,11 @@
 # B3 — última execução
 
-Executado em 2026-12-18 21:11 UTC
+Executado em 2026-12-18 23:31 UTC
 
 - anos reaproveitados do arquivo anterior: 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025
 - 2026: arquivo anual não baixado nesta execução (rápida); 240 pregões já gravados + arquivos diários
-- diário 2026-12-18 → ainda não publicado
+- diário 2026-12-18 → ok (2 registros da Vibra/BOVA11)
 
-Dias com cotação: 2237
-Primeiro: 2017-12-15 (BRDT3) · último: 2026-12-17 (VBBR3) a R$ 33.00
+Dias com cotação: 2238
+Primeiro: 2017-12-15 (BRDT3) · último: 2026-12-18 (VBBR3) a R$ 31.93
 Anos sem arquivo ou com erro: 0
