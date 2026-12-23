@@ -1,6 +1,6 @@
 # Atualização do Formulário de Referência (CVM)
 
-Execução (UTC): 2026-12-22 17:35:08
+Execução (UTC): 2026-12-23 00:06:09
 
 - 2010: sem formulário da Vibra
 - 2011: sem formulário da Vibra
