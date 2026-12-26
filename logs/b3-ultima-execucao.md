@@ -1,9 +1,9 @@
 # B3 — última execução
 
-Executado em 2026-12-25 21:59 UTC
+Executado em 2026-12-26 05:51 UTC
 
 - anos reaproveitados do arquivo anterior: 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025
-- 2026: arquivo anual não baixado nesta execução (rápida); 244 pregões já gravados + arquivos diários
+- 2026 https://bvmf.bmfbovespa.com.br/InstDados/SerHist/COTAHIST_A2026.ZIP → ok (HTTP 200, 105151274 bytes)
 - diário 2026-12-24 → ainda não publicado
 - diário 2026-12-25 → ainda não publicado
 
