@@ -1,12 +1,9 @@
 # B3 — última execução
 
-Executado em 2026-12-29 00:06 UTC
+Executado em 2026-12-29 07:05 UTC
 
 - anos reaproveitados do arquivo anterior: 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025
-- 2026: arquivo anual não baixado nesta execução (rápida); 244 pregões já gravados + arquivos diários
-- diário 2026-12-24 → ainda não publicado
-- diário 2026-12-25 → ainda não publicado
-- diário 2026-12-28 → ok (2 registros da Vibra/BOVA11)
+- 2026: arquivo anual não baixado nesta execução (rápida); 245 pregões já gravados + arquivos diários
 - diário 2026-12-29 → ainda não publicado
 - diário 2026-12-30 → ainda não publicado
 
