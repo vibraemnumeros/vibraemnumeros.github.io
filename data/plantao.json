@@ -1,7 +1,18 @@
 {
 "fonte": "B3 — Plantão de Notícias (documentos entregues pela Vibra à CVM, com o link no sistema da CVM)",
-"atualizado_em": "2026-12-30T20:56:45Z",
+"atualizado_em": "2026-12-30T21:07:52Z",
 "noticias": [
+{
+"id": 3603450,
+"data_hora": "2026-12-30 18:07:05",
+"titulo": "VIBRA (VBBR-NM) - Aviso aos Acionistas - 30/12/26 (N)",
+"doc": "IPE",
+"categoria": "Aviso aos Acionistas",
+"tipo": "Outros avisos",
+"data_ref": "2026-12-30",
+"assunto": "Aviso aos Acionistas",
+"protocolo": "1605817"
+},
 {
 "id": 3603171,
 "data_hora": "2026-12-30 17:56:03",
