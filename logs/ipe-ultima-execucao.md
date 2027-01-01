@@ -1,6 +1,6 @@
 # IPE (comunicados e fatos relevantes) — última execução
 
-Executado em 2026-12-31 17:56 UTC
+Executado em 2027-01-01 06:55 UTC
 
 - 2017: 26 documentos da Vibra
 - 2018: 153 documentos da Vibra
@@ -12,6 +12,7 @@ Executado em 2026-12-31 17:56 UTC
 - 2024: 160 documentos da Vibra
 - 2025: 123 documentos da Vibra
 - 2026: 124 documentos da Vibra
+- 2027: sem arquivo (HTTPError: HTTP Error 404: Not Found)
 - provisórios do Plantão de Notícias da B3 (ainda fora da base aberta semanal): 1
 
 Documentos (última versão): 1319
